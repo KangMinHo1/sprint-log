@@ -1,3 +1,4 @@
 # SprintLog
 
-CLI, Git, Java, Spring 학습기록을  기록
+백엔드 수업에서 배운 내용을 정리하고 성장 과정을 기록한다.
+
